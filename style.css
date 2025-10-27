@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sorts+Mill+Goudy:ital@0;1&display=swap');
+
+body {
+  background-color: #FFE6D4;
+  font-family:  "Mill Goudy", "Montserrat";
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 100;
+  color: #174143;
+}
+
+h1, h2 {
+  font-family: "Mill Goudy";
+  font-weight: 500;
+  font-style: normal;
+  color: #427A76;
+}
+
+h2 {
+  font-weight: 300;
+  font-style: italic;
+  font-size: large;
+}
+
+h1 {
+  color: #CD2C58;
+  font-size: x-large;
+}
+
+.img-circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+
+a {
+  text-decoration: none;
+}
+
+.main-container {
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  position:relative;
+  z-index: 1;
+  background: #F5E5E1;
+  color: #174143;
+  font-size: medium;
+  font-weight: 300;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  margin-top: 24px;
+  text-align: center;
+}
+
+.btn-grn {
+  background-color: #5D866C;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 8px;
+  margin-top: 24px;
+  display: inline-block;
+}
+
+.btn-grn:hover {
+  background-color: #174143;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+
+  }
+
+  70% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(0.95);
+  }
+}
+
+.list-inline {
+  padding: 0;
+}
+
+.list-inline li {
+  display: inline-block;
+  margin: 16px;
+}
+
+.list-icon {
+  color: #5D866C;
+  font-size: 36px;
+}
+
+.list-icon:hover {
+  color: #174143;
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a {
+    transition: color 0.3s ease;
+  }
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .main-container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .main-container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .main-container {
+    width: 300px;
+  }
+}
